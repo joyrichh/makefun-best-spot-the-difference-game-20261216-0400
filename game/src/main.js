@@ -327,8 +327,8 @@ function draw(now, t) {
 function applyShot(n) {
   const setups = {
     1: { scene: 0, found: [0, 3, 5, 9], score: 475, combo: 3, best: 3, time: 138, toast: '✓ The carriage cat vanished  (+150, combo ×3) — 8 to go' },
-    2: { scene: 1, found: [0, 4, 8], score: 350, combo: 2, best: 2, time: 121, toast: '🔍 Magnifier up — the window cat is hiding somewhere…', lens: true, mouse: { x: RIGHT_X + 330, y: PIC_Y + 336 } },
-    3: { scene: 2, found: [1, 4, 6, 10], score: 525, combo: 4, best: 4, time: 104, toast: '✓ Seedling label: BASIL vs BASIN  (+175, combo ×4) — 8 to go' },
+    2: { scene: 1, found: [0, 4, 8], score: 350, combo: 2, best: 2, time: 121, toast: '🔍 Magnifier up — the window cat is hiding somewhere…', lens: true, mouse: { x: RIGHT_X + 330, y: PIC_Y + 336 }, stars: [3, 0, 0], unlocked: 2 },
+    3: { scene: 2, found: [1, 4, 6, 10], score: 525, combo: 4, best: 4, time: 104, toast: '✓ Seedling label: BASIL vs BASIN  (+175, combo ×4) — 8 to go', stars: [3, 2, 0], unlocked: 3 },
     4: { scene: 1, found: [0, 1, 3, 4, 5, 7, 8, 10], score: 1180, combo: 5, best: 6, time: 67, toast: '✓ Umbrella changed colour  (+200, combo ×5) — only 4 to go!', stars: [3, 0, 0], unlocked: 2 },
   };
   const s = setups[n] || setups[1];
